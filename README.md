@@ -1,4 +1,5 @@
 # Padroes-English-School
+Este projeto modela em Java a parte central de um sistema real de gestão e prática escolar, a plataforma **English's Cool**, aplicando **8 padrões de projeto GoF** de forma integrada para resolver os problemas ao longo da modelagem. A hierarquia didática (`Livro → Lição → Parte → Item`) é estruturada com **Composite**, enquanto o ciclo de vida temporal da matrícula e os avisos da turma combinam **State**, **Observer** e **Proxy** para controlar teto de lições, congelamento de acesso e trava de questões orais; já a avaliação dos diferentes tipos de prática, o cálculo evolutivo de XP e os parâmetros globais da escola são desacoplados por **Factory Method**, **Strategy** e **Singleton**, todos orquestrados por uma **Facade** e validados por testes unitários.
 <img width="1848" height="1576" alt="image" src="https://github.com/user-attachments/assets/905a462a-aa31-46e7-afb9-d9751175c964" />
 <img width="1085" height="620" alt="image" src="https://github.com/user-attachments/assets/dc57a6a0-c277-4edb-9751-72ae92bd09d2" />
 
